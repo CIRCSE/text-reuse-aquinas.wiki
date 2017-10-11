@@ -8,4 +8,8 @@ The *Index Thomisticus Treebank* (ITTB) is an annotated version of the *Corpus T
 The ITTB therefore serves as a Gold Standard of text reuse in Aquinas and is used to evaluate TRACER's automatically-detected text reuses.
 
 ## Summa contra Gentiles
-Reused authors and works:
+* `QR`: Plato
+* `QR`: Boethius
+
+
+
