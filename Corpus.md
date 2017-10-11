@@ -3,8 +3,8 @@
 | Author  | Work | Tokens  | Types | TTR |
 |---|---|---|---|---|
 | Aquinas  | [Summa contra Gentiles](https://goo.gl/eGB4qn) | 378,160  | 17,903* | 4.7% |
-| - | [Nova Vulgata VT](https://goo.gl/T7sDzn)  | 124,967 | 15,944  | 12.75%  |
-| - | [Nova Vulgata NT](https://goo.gl/tFXT14) |   |   |   |
+| - | [Nova Vulgata NT](https://goo.gl/tFXT14) | 124,967 | 15,944  | 12.75%  |
+| - | [Nova Vulgata VT](https://goo.gl/T7sDzn) |   |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
