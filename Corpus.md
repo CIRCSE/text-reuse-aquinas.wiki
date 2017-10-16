@@ -1,3 +1,5 @@
+All texts were manually cleaned to remove as much OCR/Keyed noise as possible. It's possible, however, that some dirt may have been overlooked.
+
 | Author  | Work | Tokens  | Types | TTR |
 |---|---|---|---|---|
 | Aquinas  | [Summa contra Gentiles](https://goo.gl/eGB4qn) | 378,160  | 17,903* | 4.7% |
