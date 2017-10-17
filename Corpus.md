@@ -1,4 +1,4 @@
-All texts were manually cleaned to remove as much OCR/Keyed noise as possible. It's possible, however, that some dirt may have been overlooked.
+All texts were manually cleaned to remove as much OCR/Keyed noise as possible. **It's possible, however, that some dirt may still be in the texts.**
 
 | Author  | Work | Tokens  | Types | TTR |
 |---|---|---|---|---|
