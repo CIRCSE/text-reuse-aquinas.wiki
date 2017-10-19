@@ -1,5 +1,5 @@
 # Text Reuse in Thomas Aquinas
-Thomas Aquinas reuses literary works both literally and loosely. He typically points the reader to the source of his quote but often cites authors ambiguously (e.g. "Gregory" --> Gregory the Great? Gregory of Nyssa? Gregory of Nazianzus?).
+Thomas Aquinas reuses literary works both literally and loosely. He typically points the reader to the source of his quote but often cites authors ambiguously (e.g. "Gregory" --> Gregory the Great? Gregory of Nyssa? Gregory of Nazianzus?) or does not specify which work a citation is from.
 
 The *Index Thomisticus Treebank* (ITTB) is an annotated version of the *Corpus Thomisticum* in which text text reuse or quotations are annotated as follows:
 * `QL` = verbatim quotations (*ad litteram*).
