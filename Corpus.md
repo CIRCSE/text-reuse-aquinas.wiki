@@ -9,7 +9,7 @@ All texts were manually cleaned to remove as much OCR/Keyed noise as possible. *
 | Boethius | De Trinitate [CIRCSE] | 2,902 | 921 | 31.73% |
 | Boethius | In Porphyrii Isagogen Commenta, 1st edition [[digilibLT](http://digiliblt.lett.unipmn.it/opera.php)] | | | |
 | Boethius | In Porphyrii Isagogen Commenta, 2nd edition [[OGL](https://goo.gl/N8UBsa)] | | | |
-| Aristotle | Physica |   |   |   |
+| Aristotle | Physica [BREPOLS LLT - Copyright] |   |   |   |
 | Avicenna |   |   |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
