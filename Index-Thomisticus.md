@@ -1,1 +1,0 @@
-The _Index Thomisticus_ lists all words that make up Aquinas' _opera omnia_. The Index amounts to over 8.700.000 words (tokens).
