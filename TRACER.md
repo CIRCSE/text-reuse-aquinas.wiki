@@ -1,0 +1,32 @@
+Below are the settings used for text reuse detection tasks with TRACER.
+
+## Task #1
+### Corpus 
+* SCG.txt
+* boethius-deTrinitate.txt
+* boethius-PhilosophiaeConsolationis.txt
+* vulgata-VT.txt
+* vulgata-NT.txt
+
+**TOTAL** = 82,933 rows of text/reuse units
+
+### Linguistic files
+* TBA
+* TBA
+
+### TRACER configuration
+* `<property name="PREPROCESSING_IMPL" value="eu.etrap.tracer.preprocessing.WordLevelPreprocessingImpl" />`
+   * `<property name="boolLemmatisation" value="true" />`
+   * `<property name="boolReplaceSynonyms" value="true" />`
+   * `<property name="boolReplaceStringSimilarWords" value="false" />`
+   * `<property name="boolRemoveDiachritics" value="false" />`
+   * `<property name="boolMakeAllLowerCase" value="true" />`
+   * `<property name="boolReplaceWordByWordLength" value="false" />`
+* `<property name="TRAINING_IMPL" value="eu.etrap.tracer.featuring.semantic.WordBasedTrainingImpl"/>`
+* `<property name="LINKING_IMPL" value="eu.etrap.tracer.linking.InterCorpusLinkingImpl"/>`
+  * `<property name="intWorkNumbering" value="1000000" />`
+* `<property name="SCORING_IMPL" value="eu.etrap.tracer.scoring.feature.selected.symmetric.SelectedFeatureResemblanceSimilarityImpl"/>`
+  * `<property name="dblScoringThreshold" value="0.5" />`
+
+### Results
+
