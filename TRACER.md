@@ -15,19 +15,19 @@ Below are the settings used for text reuse detection tasks with TRACER.
 * lemma.syno
 
 ### TRACER configuration
-* `<property name="PREPROCESSING_IMPL" value="eu.etrap.tracer.preprocessing.WordLevelPreprocessingImpl" />`
+* **PREPROCESSING:** `<property name="PREPROCESSING_IMPL" value="eu.etrap.tracer.preprocessing.WordLevelPreprocessingImpl" />`
    * `<property name="boolLemmatisation" value="true" />`
    * `<property name="boolReplaceSynonyms" value="true" />`
    * `<property name="boolReplaceStringSimilarWords" value="false" />`
    * `<property name="boolRemoveDiachritics" value="false" />`
    * `<property name="boolMakeAllLowerCase" value="true" />`
    * `<property name="boolReplaceWordByWordLength" value="false" />`
-* `<property name="TRAINING_IMPL" value="eu.etrap.tracer.featuring.semantic.WordBasedTrainingImpl"/>`
-* `<property name="LINKING_IMPL" value="eu.etrap.tracer.linking.InterCorpusLinkingImpl"/>`
+* **FEATURING:** `<property name="TRAINING_IMPL" value="eu.etrap.tracer.featuring.semantic.WordBasedTrainingImpl"/>`
+* **LINKING (NO MW):** `<property name="LINKING_IMPL" value="eu.etrap.tracer.linking.InterCorpusLinkingImpl"/>`
   * `<property name="intWorkNumbering" value="1000000" />`
-* `<property name="SELECTION_IMPL" value="eu.etrap.tracer.selection.localglobal.LocalMaxFeatureFrequencySelectorImpl"/>`
+* **SELECTION:** `<property name="SELECTION_IMPL" value="eu.etrap.tracer.selection.localglobal.LocalMaxFeatureFrequencySelectorImpl"/>`
   * `<property name="dblFeatureDensity" value="0.8" />`
-* `<property name="SCORING_IMPL" value="eu.etrap.tracer.scoring.feature.selected.symmetric.SelectedFeatureResemblanceSimilarityImpl"/>`
+* **SCORING:** `<property name="SCORING_IMPL" value="eu.etrap.tracer.scoring.feature.selected.symmetric.SelectedFeatureResemblanceSimilarityImpl"/>`
   * `<property name="dblScoringThreshold" value="0.5" />`
 
 ### Results
