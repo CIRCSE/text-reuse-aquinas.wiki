@@ -12,7 +12,7 @@ Below are the settings used for text reuse detection tasks with TRACER.
 
 ### Linguistic files
 * `lemma-mapping.list`: This 3-column file (`lemma-baseform-pos`) lists all lemmas in our texts as lemmatised by LemLat 3. Not all words could be lemmatised. The list of `unknowns` can be accessed [HERE](https://github.com/CIRCSE/text-reuse-aquinas/tree/master/corpus-lemmatised).
-* `lemma.syno`
+* `lemma.syno`, **NO BABELNET LOOK-UP**
 
 ### TRACER configuration
 * **PREPROCESSING:** `<property name="PREPROCESSING_IMPL" value="eu.etrap.tracer.preprocessing.WordLevelPreprocessingImpl" />`
