@@ -11,8 +11,8 @@ Below are the settings used for text reuse detection tasks with TRACER.
 **TOTAL** = 82,933 rows of text/reuse units
 
 ### Linguistic files
-* TBA
-* TBA
+* lemma-mapping.list
+* lemma.syno
 
 ### TRACER configuration
 * `<property name="PREPROCESSING_IMPL" value="eu.etrap.tracer.preprocessing.WordLevelPreprocessingImpl" />`
@@ -25,6 +25,8 @@ Below are the settings used for text reuse detection tasks with TRACER.
 * `<property name="TRAINING_IMPL" value="eu.etrap.tracer.featuring.semantic.WordBasedTrainingImpl"/>`
 * `<property name="LINKING_IMPL" value="eu.etrap.tracer.linking.InterCorpusLinkingImpl"/>`
   * `<property name="intWorkNumbering" value="1000000" />`
+* `<property name="SELECTION_IMPL" value="eu.etrap.tracer.selection.localglobal.LocalMaxFeatureFrequencySelectorImpl"/>`
+  * `<property name="dblFeatureDensity" value="0.8" />`
 * `<property name="SCORING_IMPL" value="eu.etrap.tracer.scoring.feature.selected.symmetric.SelectedFeatureResemblanceSimilarityImpl"/>`
   * `<property name="dblScoringThreshold" value="0.5" />`
 
