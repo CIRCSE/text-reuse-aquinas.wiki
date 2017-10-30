@@ -11,7 +11,7 @@ Below are the settings used for text reuse detection tasks with TRACER.
 **TOTAL** = 82,933 rows of text/reuse units
 
 ### Linguistic files
-* lemma-mapping.list
+* `lemma-mapping.list`: This 3-column file (`lemma-baseform-pos`) lists all lemmas in our texts as lemmatised by LemLat 3. Not all words could be lemmatised. The list of `unknowns` can be accessed [HERE](https://github.com/CIRCSE/text-reuse-aquinas/tree/master/corpus-lemmatised).
 * lemma.syno
 
 ### TRACER configuration
