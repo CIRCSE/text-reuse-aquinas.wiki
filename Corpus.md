@@ -7,13 +7,13 @@ All texts were manually cleaned to remove as much OCR/Keyed noise as possible. *
 | - | Nova Vulgata VT - [[Vaticano](https://goo.gl/T7sDzn)] | 518,179 | 40,741<sup>2</sup>  | 7.86% |
 | Boethius | Philosophiae Consolationis [[OGL](https://goo.gl/YLYp6e)] | 24,924 | 8,340 | 33.46% |
 | Boethius | De Trinitate [CIRCSE] | 2,902 | 921 | 31.73% |
-| Boethius | In Porphyrii Isagogen Commenta, 1st edition [[digilibLT](http://digiliblt.lett.unipmn.it/opera.php)] | | | |
-| Boethius | In Porphyrii Isagogen Commenta, 2nd edition [[OGL](https://goo.gl/N8UBsa)] | | | |
 | Aristotle | Physica [BREPOLS LLT - Copyright] |   |   |   |
-| Avicenna |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+| Aristotle | Metaphysica [[Wikipedia, ed. Moerbeke](http://www.logicmuseum.com/wiki/Authors/Aristotle/metaphysics)] |  |   |   |
 | **TOTAL**  |   |   |   |   |
+
+[//]: # (comment)
+[//]: # (Boethius, In Porphyrii Isagogen Commenta, 1st edition http://digiliblt.lett.unipmn.it/opera.php)
+[//]: # (Boethius, In Porphyrii Isagogen Commenta, 2nd edition https://goo.gl/N8UBsa)
 
 <sup>1</sup>Total number of types in `SCG.txt.types-no-numerals` file. Total number of types in `SCG.txt.types` (Roman and Arabic numerals included): 18,368.
 
