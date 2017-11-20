@@ -7,8 +7,7 @@ All texts were manually cleaned to remove as much OCR/Keyed noise as possible. *
 | - | Nova Vulgata VT - [[Vaticano](https://goo.gl/T7sDzn)] | 518,179 | 40,741<sup>2</sup>  | 7.86% |
 | Boethius | Philosophiae Consolationis [[OGL](https://goo.gl/YLYp6e)] | 24,924 | 8,340 | 33.46% |
 | Boethius | De Trinitate [CIRCSE] | 2,902 | 921 | 31.73% |
-| Aristotle | Physica [BREPOLS LLT - Copyright] |   |   |   |
-| Aristotle | Metaphysica [[Wikipedia, ed. Moerbeke](http://www.logicmuseum.com/wiki/Authors/Aristotle/metaphysics)] |  |   |   |
+| Aristotle | Metaphysica [[Wikipedia, ed. Moerbeke](http://www.logicmuseum.com/wiki/Authors/Aristotle/metaphysics)] | 59,314 | 5,344 | 9% |
 | **TOTAL**  |   |   |   |   |
 
 [//]: # (comment)
