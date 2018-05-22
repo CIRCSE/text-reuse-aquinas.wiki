@@ -1,1 +1,0 @@
-The _Index Thomisticus_ lists all words that make up Aquinas' _opera omnia_. The _Index_ amounts to over 8.700.000 words (tokens). The _Index Thomisticus Treebank_ covers N% of the _Index Thomisticus_. The treebanked portion of the _Index_ contains information about citations and Aquinas' sources (`QR`, `QS`, `QL`).
